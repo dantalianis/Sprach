@@ -1,1 +1,1 @@
-VIE Sprachtrainer. Upload index.html, manifest.webmanifest, sw.js, icon-192.png and icon-512.png to the root of a public GitHub repository. Settings > Pages > Deploy from a branch > main / (root). Open HTTPS URL in Safari, Share > Add to Home Screen > Open as Web App. Progress is local; export regularly. Author-created course, not official VIAS material.
+Aviation Academy — Fachkurs (02.12.2026). Upload the five extracted files to the repository root. Online navigation is network-first; offline fallback uses this edition.
